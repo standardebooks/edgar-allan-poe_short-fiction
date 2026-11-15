@@ -299,7 +299,7 @@ table[epub|type~="z3998:drama"]{
 	padding: 0 0 .5em;
 }
 
-@supports(writing-mode: sideways-lr){
+@supports((writing-mode: sideways-lr) and (display: flex)){
 	#thou-art-the-man [epub|type~="z3998:letter"]{
 		align-items: center;
 		display: flex;
