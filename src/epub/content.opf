@@ -31,21 +31,21 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">Short stories</dc:subject>
-		<dc:subject id="subject-2">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-3">Horror tales, American</dc:subject>
-		<dc:subject id="subject-4">American fiction--19th century</dc:subject>
-		<dc:subject id="subject-5">Poe, Edgar Allan, 1809-1849</dc:subject>
-		<dc:subject id="subject-6">Indexes</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85121813</meta>
+		<dc:subject id="subject-2">Fantasy fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85047114</meta>
+		<dc:subject id="subject-3">Horror tales, American</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85062085</meta>
+		<dc:subject id="subject-4">American fiction--19th century</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85004319</meta>
+		<dc:subject id="subject-5">Poe, Edgar Allan, 1809-1849</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">n79029745</meta>
+		<dc:subject id="subject-6">Indexes</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85064865</meta>
 		<meta property="schema:genre">Adventure</meta>
