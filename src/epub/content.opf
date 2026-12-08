@@ -95,6 +95,8 @@
 		<meta id="collection-8-entry-1" property="schema:hasPart" refines="#collection-8">schema:hasPart</meta>
 		<meta property="rdf:type" refines="#collection-8-entry-1">http://schema.org/CreativeWork</meta>
 		<meta property="schema:name" refines="#collection-8-entry-1">Tales of Mystery &amp; Imagination</meta>
+		<meta id="collection-9" property="belongs-to-collection">Bokklubben World Library</meta>
+		<meta property="collection-type" refines="#collection-9">set</meta>
 		<meta property="schema:abstract">A collection of Edgar Allan Poe’s short fiction, ordered by date of publication.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/edgar-allan-poe"&gt;Edgar Allan Poe&lt;/a&gt; is one of the primary figures of American nineteenth-century literature. His writing was heavily influenced by Romanticism ideals of emotion and feeling, and although mostly known for his Gothic-tinged horror, his tales jump between many different genres, including science-fiction, satire, humor, mystery, and even early detective fiction.&lt;/p&gt;
